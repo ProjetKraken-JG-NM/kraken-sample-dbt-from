@@ -17,3 +17,6 @@ Attendu : seed, modèles et tests en `PASS`.
 ## Limites
 
 Ce dépôt n'a pas de `Dockerfile` : il ne passe pas tel quel le workflow du Lab 3b. Il sert à la détection des types, aux tests du projet et à la soutenance.
+
+
+La CI Kraken vérifie ce job et publie le DAG de développement sur main.
